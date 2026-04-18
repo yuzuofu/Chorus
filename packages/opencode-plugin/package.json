@@ -1,0 +1,26 @@
+{
+  "name": "@chorus-aidlc/chorus-opencode-plugin",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for Chorus AI-DLC collaboration platform — skill-based workflow guidance with MCP direct connection",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chorus-AIDLC/Chorus",
+    "directory": "packages/opencode-plugin"
+  },
+  "homepage": "https://chorus-aidlc.github.io/Chorus/",
+  "keywords": ["opencode", "chorus", "ai-dlc", "mcp", "plugin", "agent", "skill"],
+  "files": [
+    "src",
+    "skills",
+    "README.md"
+  ]
+}
